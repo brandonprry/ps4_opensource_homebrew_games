@@ -5,6 +5,10 @@ These are all the PS4 packages (`.pkg`) built on the 192.168.1.95 build box for 
 - Install by copying it to `/data/pkg` over GoldHEN FTP (port 2121) and using GoldHEN's package installer.
 - Sizes are approximate.
 
+These are available for download here.
+
+`https://drive.google.com/drive/folders/1kFyY7Fhm9jjKz7xvazT89YxyyTqY0Cgi?usp=drive_link`
+
 ## Original games
 
 | Filename | Title | Description |
@@ -21,7 +25,6 @@ These are all the PS4 packages (`.pkg`) built on the 192.168.1.95 build box for 
 | `IV0000-CRDM00003_00-CRISPYHERETIC001.pkg` (32 MB) | **Heretic** (Crispy Heretic) | Raven's dark-fantasy shooter on the Doom engine, bundled with the full GOG game data. |
 | `IV0000-CRDM00004_00-CRISPYHEXEN00001.pkg` (43 MB) | **Hexen** (Crispy Hexen) | Raven's hub-based fantasy shooter with three character classes, bundled with the full GOG game data. |
 | `IV0000-DHEW00003_00-DHEWM3PS40000001.pkg` (3.5 GB) | **Doom 3** (dhewm3) | The dhewm3 port of Doom 3, a sci-fi survival-horror shooter on Mars, with the D3HDP high-definition texture pack. Full self-contained package. |
-| `IV0000-DHEW00099_00-DHEWM3PS4DEV0001.pkg` (24 MB) | **Doom 3 (dev build)** | Small development build of the dhewm3 port. It loads the game data from `/data/dhewm3/` instead of bundling it. Used for fast iteration. |
 | `IV0000-RTCW00001_00-IORTCWSP00000001.pkg` (661 MB) | **Return to Castle Wolfenstein** (iortcw) | Single-player campaign of the WWII occult shooter on the iortcw engine, with the GOG game data. |
 | `IV0000-OMHA00001_00-OPENMOHAAPS40001.pkg` (2.7 GB) | **Medal of Honor: Allied Assault** (OpenMoHAA) | Open-source engine for the WWII shooter, with the GOG game data. |
 | `IV0000-URBT00001_00-URBANTERROR43401.pkg` (1.5 GB) | **Urban Terror 4.3.4** | Realistic-meets-arcade tactical team shooter on ioquake3. |
