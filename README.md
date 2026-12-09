@@ -10,6 +10,10 @@ These are available for download here.
 
 `https://drive.google.com/drive/folders/1kFyY7Fhm9jjKz7xvazT89YxyyTqY0Cgi?usp=drive_link`
 
+Support the project here.
+
+`https://www.etsy.com/listing/4633716494/ps4-open-source-homebrew-game-pack`
+
 ## Original games
 
 | Filename | Title | Description |
